@@ -90,7 +90,7 @@ export default function Home(){
       </article>
       <article className="trainingUpdateCard">
         <div>
-          <span className="trainingStatus">Formación en curso</span>
+          <span className="trainingStatus">Actividad realizada</span>
           <h3>Formación específica presencial del CFIE de León</h3>
           <p className="trainingLocation">En sus instalaciones</p>
           <p className="trainingDates"><strong>Semana II:</strong> del 23 al 26 de noviembre</p>
