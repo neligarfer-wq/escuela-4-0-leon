@@ -77,25 +77,38 @@ export default function Home(){
     <section id="formacion" className="trainingUpdates">
       <div className="trainingUpdatesIntro">
         <span className="kicker">Formación Escuela 4.0</span>
-        <h2>Formación y recursos para el profesorado</h2>
-        <p>Consulta aquí las actividades formativas relacionadas con Escuela 4.0. Consulta las convocatorias de los CFIE para conocer nuevas plazas y fechas.</p>
+        <h2>Formaciones disponibles</h2>
+        <p>Convocatorias abiertas o recursos de autoformación relacionados con el pensamiento computacional, la programación, la inteligencia artificial y Código Escuela 4.0.</p>
       </div>
       <article className="trainingUpdateCard">
         <div>
-          <span className="trainingStatus">Actividad realizada</span>
-          <h3>DESCONECTate: Pensamiento computacional sin pantallas</h3>
-          <p className="trainingLocation">CFIE de Ponferrada · Infantil, Primaria y Secundaria</p>
-          <p className="trainingDates"><strong>Lunes 23 de noviembre:</strong> de 17:30 a 19:30 h</p>
+          <span className="trainingStatus trainingStatusOpen">Inscripción abierta</span>
+          <h3>Pensamiento computacional</h3>
+          <p className="trainingLocation">CRFPTIC · Formación en línea</p>
+          <p className="trainingDates"><strong>30 horas · 300 plazas</strong><br/>Inscripción: del 1 de diciembre al 26 de enero</p>
         </div>
+        <a className="trainingCall" href="https://crfptic.centros.educa.jcyl.es/sitio/index.cgi?wid_item=287&amp;wid_seccion=5" target="_blank" rel="noreferrer"><strong>Información</strong>Consultar convocatoria</a>
       </article>
       <article className="trainingUpdateCard">
         <div>
-          <span className="trainingStatus">Actividad realizada</span>
-          <h3>Formación específica presencial del CFIE de León</h3>
-          <p className="trainingLocation">En sus instalaciones</p>
-          <p className="trainingDates"><strong>Semana II:</strong> del 23 al 26 de noviembre</p>
+          <span className="trainingStatus trainingStatusOpen">Inscripción abierta</span>
+          <h3>Inteligencia artificial: introducción a la creación de prompts</h3>
+          <p className="trainingLocation">CRFPTIC · Formación en línea</p>
+          <p className="trainingDates"><strong>30 horas · 300 plazas</strong><br/>Inscripción: del 1 de diciembre al 26 de enero</p>
         </div>
+        <a className="trainingCall" href="https://crfptic.centros.educa.jcyl.es/sitio/index.cgi?wid_item=287&amp;wid_seccion=5" target="_blank" rel="noreferrer"><strong>Información</strong>Consultar convocatoria</a>
       </article>
+      <article className="trainingUpdateCard">
+        <div>
+          <span className="trainingStatus trainingStatusOpen">Inscripción abierta</span>
+          <h3>Iniciación a HTML, CSS y JavaScript</h3>
+          <p className="trainingLocation">CRFPTIC · Formación en línea</p>
+          <p className="trainingDates"><strong>36 horas · 300 plazas</strong><br/>Inscripción: del 1 de diciembre al 26 de enero</p>
+        </div>
+        <a className="trainingCall" href="https://crfptic.centros.educa.jcyl.es/sitio/index.cgi?wid_item=287&amp;wid_seccion=5" target="_blank" rel="noreferrer"><strong>Información</strong>Consultar convocatoria</a>
+      </article>
+      <a className="academyAccess" href="https://code.intef.es/formacion/" target="_blank" rel="noreferrer"><span><strong>Autoformación de Código Escuela 4.0 · INTEF</strong><small>Recursos permanentes sobre pensamiento computacional, programación, robótica e inteligencia artificial</small></span><span className="academyAccessCta">Consultar <ExternalLink size={17}/></span></a>
+      <a className="academyAccess" href="https://crfptic.centros.educa.jcyl.es/sitio/index.cgi?wid_item=287&amp;wid_seccion=5" target="_blank" rel="noreferrer"><span><strong>CRFPTIC · Inscripción abierta</strong><small>Consulta la oferta completa y los enlaces de inscripción</small></span><span className="academyAccessCta">Consultar <ExternalLink size={17}/></span></a>
       <a className="academyAccess" href="https://cfieleon.centros.educa.jcyl.es/" target="_blank" rel="noreferrer"><span><strong>CFIE de León</strong><small>Consulta próximas convocatorias y actividades formativas</small></span><span className="academyAccessCta">Consultar <ExternalLink size={17}/></span></a>
       <a className="academyAccess" href="https://cfieponferrada.centros.educa.jcyl.es/" target="_blank" rel="noreferrer"><span><strong>CFIE de Ponferrada</strong><small>Consulta próximas convocatorias y actividades formativas</small></span><span className="academyAccessCta">Consultar <ExternalLink size={17}/></span></a>
       <a className="academyAccess" href="https://academy.smarttech.com/#/signup-form" target="_blank" rel="noreferrer"><span><strong>SMART Academy</strong><small>Registro y acceso a la plataforma de formación</small></span><span className="academyAccessCta">Acceder <ExternalLink size={17}/></span></a>
